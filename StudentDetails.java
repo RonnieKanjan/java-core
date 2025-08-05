@@ -1,6 +1,6 @@
 class Student {
 	private int prn, rollNo;
-	private static int itCounter, compsCounter, aiCounter, rollCounter;
+	private static int itCounter, compsCounter, aiCounter, prnCounter;
 	String name, branch;
 
 	void setData(String n, String br) {
@@ -8,14 +8,14 @@ class Student {
 		branch = br;
 
 		if(br.equals("IT")) {
-			prn = ++itCounter;
+			rollNo = ++itCounter;
 		} else if(br.equals("AI")) {
-			prn = ++aiCounter;
+			rollNo = ++aiCounter;
 		} else {
-			prn = ++compsCounter;
+			rollNo = ++compsCounter;
 		}
 
-		rollNo = ++rollCounter;
+		prn = ++prnCounter;
 
 	}
 
