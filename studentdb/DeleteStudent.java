@@ -19,32 +19,21 @@ public class DeleteStudent {
 
 			String line = null;
 			for(int i = 0; i < students.length; i++) { 
-				if(students[i].enrollNo != enrollNo) {
-					pw.println("Name = " + students[i].name);
-					pw.println("Branch = " + students[i].branch); 
-					pw.println("Enrollment Number = " + students[i].enrollNo); 
-					pw.println("Roll Number = " + students[i].rollNo); 
-					pw.println("-------------"); 
-				}
+				if(students[i].enrollNo == enrollNo) continue;
+				pw.println("Name = " + students[i].name);
+				pw.println("Branch = " + students[i].branch); 
+				pw.println("Enrollment Number = " + students[i].enrollNo); 
+				pw.println("Roll Number = " + students[i].rollNo); 
+				pw.println("-------------"); 
+				
 			}
 			System.out.println("Student Deleted Successfully!");
+			EncryptFile enc = new EncryptFile();
+			enc.encrypt();
 		} catch(FileNotFoundException e) {
 			e.printStackTrace();
 		} catch(IOException e) {
 			e.printStackTrace();
-		} // finally {
-		// 	try {
-		// 		if(fout != null) 
-		// 			fout.close();
-
-		// 		if(pw != null) 
-		// 			pw.close();
-
-		// 		if(br != null)
-		// 			br.close();
-		// 	} catch(IOException e) {
-		// 		e.printStackTrace();
-		// 	}
-		// }
+		}
 	}
 }

@@ -11,6 +11,8 @@ public class DisplayStudentData {
 		FileInputStream fis = null;
 		InputStreamReader isr = null;
 		BufferedReader bfis = null;	
+		DecryptFile dec = new DecryptFile();
+		dec.decrypt();
 
 		try {
 			fis = new FileInputStream("./studentdb/students.txt");
@@ -29,6 +31,9 @@ public class DisplayStudentData {
 				System.out.println("No students found in database");
 
 			bfis.close();
+
+			EncryptFile enc = new EncryptFile();
+			enc.encrypt();
 		} catch(FileNotFoundException e) {
 			e.printStackTrace();
 		} catch(IOException e) {

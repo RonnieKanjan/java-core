@@ -13,12 +13,7 @@ public class AddStudentData {
 		BufferedReader br = null;
 
 		try {
-			isr = new InputStreamReader(System.in);
-			br = new BufferedReader(isr);
 			RetrieveData r = new RetrieveData();
-
-			System.out.print("Enter the number of students you would like to enter: ");
-			n = Integer.parseInt(br.readLine());
 
 			Student s[] = r.getData();
 
@@ -37,7 +32,20 @@ public class AddStudentData {
 						lastAI = s[i].rollNo;
 				}
 			}
+
+		} catch(ArrayIndexOutOfBoundsException e) {
+
+		} catch(NullPointerException e) {
+
+		}
+
+		try {
+			isr = new InputStreamReader(System.in);
+			br = new BufferedReader(isr);
 	
+			System.out.print("Enter the number of students you would like to enter: ");
+			n = Integer.parseInt(br.readLine());
+
 			Student students[] = new Student[n];
 
 			for(int i = 0; i < n; i++) {
@@ -51,8 +59,7 @@ public class AddStudentData {
 				if(i == 0) students[i].setCounter(lastenr, lastCC, lastIT, lastAI);
 				students[i].setData();
 			}
-
-
+	
 			SaveStudentsToFile saver = new SaveStudentsToFile();
 			saver.saveStudents(students);
 		} catch(IOException e) {

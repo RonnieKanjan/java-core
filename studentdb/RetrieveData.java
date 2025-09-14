@@ -15,6 +15,9 @@ public class RetrieveData {
 		FileInputStream fis = null;
 		InputStreamReader isr = null;
 		BufferedReader bfis = null;
+
+		DecryptFile dec = new DecryptFile();
+		dec.decrypt();
 		
 		try {
 			fis = new FileInputStream("./studentdb/students.txt");
@@ -73,7 +76,11 @@ public class RetrieveData {
 		// 	} catch(IOException e) {
 		// 		e.printStackTrace();
 		// 	}
-			return storedStudents;
 		}
+		
+		EncryptFile enc = new EncryptFile();
+		enc.encrypt();
+
+		return storedStudents;
 	}
 }

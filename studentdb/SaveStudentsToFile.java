@@ -17,6 +17,9 @@ public class SaveStudentsToFile {
 		String filePath = "./studentdb/students.txt";
 
 		try {
+			DecryptFile dec = new DecryptFile();
+			dec.decrypt();
+			
 			fout = new FileOutputStream(filePath, true);
 			isr = new InputStreamReader(System.in);
 			br = new BufferedReader(isr);
@@ -31,6 +34,10 @@ public class SaveStudentsToFile {
 				pw.println("-------------"); 
 			}
 
+			pw.close();
+
+			EncryptFile enc = new EncryptFile();
+			enc.encrypt();
 		} catch(FileNotFoundException e) {
 			e.printStackTrace();
 		} catch(IOException e) {
