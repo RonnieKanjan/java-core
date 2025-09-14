@@ -43,7 +43,7 @@ public class UpdateStudent {
 			DecryptFile dec = new DecryptFile();
 			dec.decrypt();
 
-			fout = new FileOutputStream("./studentdb/students.txt");
+			fout = new FileOutputStream("./studentdb/students.hr");
 			pw = new PrintWriter(fout, true);
 
 			for(int i = 0; i < students.length; i++) { 
@@ -58,9 +58,9 @@ public class UpdateStudent {
 			EncryptFile enc = new EncryptFile();
 			enc.encrypt();		
 		} catch(FileNotFoundException e) {
-			e.printStackTrace();
+			
 		} catch(IOException e) {
-			e.printStackTrace();
+			
 		} 
 	}
 }

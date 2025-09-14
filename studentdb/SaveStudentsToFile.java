@@ -14,7 +14,7 @@ public class SaveStudentsToFile {
 		BufferedReader br = null;
 		PrintWriter pw = null;
 
-		String filePath = "./studentdb/students.txt";
+		String filePath = "./studentdb/students.hr";
 
 		try {
 			DecryptFile dec = new DecryptFile();
@@ -39,24 +39,13 @@ public class SaveStudentsToFile {
 			EncryptFile enc = new EncryptFile();
 			enc.encrypt();
 		} catch(FileNotFoundException e) {
-			e.printStackTrace();
+			
 		} catch(IOException e) {
-			e.printStackTrace();
+			
 		}catch(NullPointerException e) {
-			e.printStackTrace();
+			
 		} catch(ArrayIndexOutOfBoundsException e) {
-			e.printStackTrace();
-		}  // finally {
-			// EncryptFile enc = new EncryptFile();
-			// enc.encrypt(filePath, 4);
-		// 	if(fout != null) 
-		// 		fout.close();
-
-		// 	if(br != null)
-		// 		bfis.close();
-
-		// 	if(pw != null)
-		// 		pw.close();
-		// }
+			
+		} 
 	}
 }

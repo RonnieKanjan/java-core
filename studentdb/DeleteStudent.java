@@ -13,7 +13,7 @@ public class DeleteStudent {
 		BufferedReader br = null;
 		PrintWriter pw = null;
 		try {
-			fout = new FileOutputStream("./studentdb/students.txt");
+			fout = new FileOutputStream("./studentdb/students.hr");
 			br = new BufferedReader(new InputStreamReader(System.in));
 			pw = new PrintWriter(fout, true);
 
@@ -31,9 +31,9 @@ public class DeleteStudent {
 			EncryptFile enc = new EncryptFile();
 			enc.encrypt();
 		} catch(FileNotFoundException e) {
-			e.printStackTrace();
+			
 		} catch(IOException e) {
-			e.printStackTrace();
+			
 		}
 	}
 }

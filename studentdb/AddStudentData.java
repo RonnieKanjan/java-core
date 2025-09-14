@@ -63,17 +63,6 @@ public class AddStudentData {
 			SaveStudentsToFile saver = new SaveStudentsToFile();
 			saver.saveStudents(students);
 		} catch(IOException e) {
-			e.printStackTrace();
-		} //finally {
-		// 	try {
-		// 		if(br != null)
-		// 			br.close();
-
-		// 		if(isr != null)
-		// 			isr.close();
-		// 	} catch(IOException e) {
-		// 		e.printStackTrace();
-		// 	}
-		// }
+		} 
 	}
 }

@@ -12,7 +12,7 @@ import java.io.FileInputStream;
 public class EncryptFile {
 	public void encrypt() {		
 		try {
-			final String filePath = "./studentdb/students.txt";
+			final String filePath = "./studentdb/students.hr";
 			final int offset = 4;
 
 			FileInputStream fis = new FileInputStream(filePath);
@@ -40,11 +40,11 @@ public class EncryptFile {
 			pw.close();
 
 		} catch(FileNotFoundException e) {
-			e.printStackTrace();
+			
 		} catch (IOException e) {
-			e.printStackTrace();
+			
 		} catch (Exception e) {
-			e.printStackTrace();
+			
 		}
 	}
 }

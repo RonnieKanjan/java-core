@@ -15,7 +15,7 @@ public class DisplayStudentData {
 		dec.decrypt();
 
 		try {
-			fis = new FileInputStream("./studentdb/students.txt");
+			fis = new FileInputStream("./studentdb/students.hr");
 			isr = new InputStreamReader(fis);
 			bfis = new BufferedReader(isr);
 
@@ -35,19 +35,9 @@ public class DisplayStudentData {
 			EncryptFile enc = new EncryptFile();
 			enc.encrypt();
 		} catch(FileNotFoundException e) {
-			e.printStackTrace();
+			
 		} catch(IOException e) {
-			e.printStackTrace();
-		} // finally {
-		// 	try {
-		// 		if(fis != null) 
-		// 			fis.close();
-
-		// 		if(bfis != null)
-		// 			bfis.close();
-		// 	} catch(IOException e) {
-		// 		e.printStackTrace();
-		// 	}
-		// }
+			
+		} 
 	}
 }
