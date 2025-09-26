@@ -13,7 +13,7 @@
  * finalize() is made private as it shouldn't be allowed to access outside of the class
  */
 
-class Sample {
+class FinalizeDemo {
 	int a;
 
 	void method() {

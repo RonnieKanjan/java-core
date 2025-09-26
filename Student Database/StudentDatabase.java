@@ -12,6 +12,7 @@ import studentdb.SearchStudent;
 import studentdb.DeleteStudent;
 import studentdb.EncryptFile;
 import studentdb.DecryptFile;
+import studentdb.CalculateCGPA;
 
 class StudentDatabase {
 	public static void main(String[] args) {

@@ -24,6 +24,7 @@ public class DeleteStudent {
 				pw.println("Branch = " + students[i].branch); 
 				pw.println("Enrollment Number = " + students[i].enrollNo); 
 				pw.println("Roll Number = " + students[i].rollNo); 
+				pw.println("Semester = " + students[i].sem); 
 				pw.println("-------------"); 
 				
 			}

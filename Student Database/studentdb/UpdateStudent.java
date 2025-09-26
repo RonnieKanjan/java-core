@@ -27,6 +27,9 @@ public class UpdateStudent {
 
 					System.out.print("Editted branch:");
 					students[i].branch = br.readLine();
+
+					System.out.print("Editted sem:");
+					students[i].branch = br.readLine();
 				}
 			}
 
@@ -51,6 +54,7 @@ public class UpdateStudent {
 				pw.println("Branch = " + students[i].branch); 
 				pw.println("Enrollment Number = " + students[i].enrollNo); 
 				pw.println("Roll Number = " + students[i].rollNo); 
+				pw.println("Semester = " + students[i].sem); 
 				pw.println("-------------"); 
 			}
 			System.out.println("Student Updated Successfully!");

@@ -54,10 +54,22 @@ public class AddStudentData {
 				
 				System.out.print("Enter branch for Student" + (i + 1) + ": ");
 				String branch = br.readLine();
+
+				System.out.print("Which semester is the student in? ");
+				int sem = Integer.parseInt(br.readLine());
 				
-				students[i] = new Student(name, branch);
+				students[i] = new Student(name, branch, sem);
 				if(i == 0) students[i].setCounter(lastenr, lastCC, lastIT, lastAI);
 				students[i].setData();
+
+				for(int r = 0; r < sem; r++) {
+					for(int c = 0; c < 9; c++) {
+						System.out.print("Enter marks for " + students[i].subjects[r][c] + "(Max Marks: " + students[i].maxMarks[r][c] + ")");
+						students[i].marksObtained[r][c] = Integer.parseInt(br.readLine());
+					}
+				}
+				CalculateCGPA calc = new CalculateCGPA();
+				calc.calcCGPA(students[i]);
 			}
 	
 			SaveStudentsToFile saver = new SaveStudentsToFile();

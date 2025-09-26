@@ -37,9 +37,9 @@ public class RetrieveData {
 
 			i = 0;
 			while(line != null) {
-				char idxZero = line.charAt(0);
-				int equalIndex = line.indexOf("=");
-				String value = line.substring(equalIndex + 2);
+				char idxZero = line.trim().charAt(2);
+				int equalIndex = line.trim().indexOf("=");
+				String value = line.trim().substring(equalIndex + 2);
 
 				if(idxZero == 'N') {
 					s[i].name = value;
@@ -49,7 +49,9 @@ public class RetrieveData {
 					s[i].branch = value;
 				} else if(idxZero == 'R') {
 					s[i].rollNo = Integer.parseInt(value);
-				} else {
+				} else if(idxZero == 'S') {
+					s[i].sem = Integer.parseInt(value);
+				}else {
 					i++;
 				}
 				line = bfis.readLine();

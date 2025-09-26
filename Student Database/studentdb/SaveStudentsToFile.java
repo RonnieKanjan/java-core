@@ -27,11 +27,18 @@ public class SaveStudentsToFile {
 			String line = null;
 			
 			for(int i = 0; i < s.length; i++) { 
-				pw.println("Name = " + s[i].name);
-				pw.println("Branch = " + s[i].branch); 
-				pw.println("Enrollment Number = " + s[i].enrollNo); 
-				pw.println("Roll Number = " + s[i].rollNo); 
-				pw.println("-------------"); 
+				pw.println("->Name = " + s[i].name);
+				pw.println("->Branch = " + s[i].branch); 
+				pw.println("->Enrollment Number = " + s[i].enrollNo); 
+				pw.println("->Roll Number = " +s[i].rollNo); 
+				pw.println("->Semester = " + s[i].sem); 
+				for(int r = 0; r < s[i].sem; r++) {
+					pw.println("->Marks for sem " + (r + 1) + ": ");
+					for(int c = 0; c < 9; c++) {
+						pw.print("       " + s[i].subjects[r][c] + ": " + s[i].marksObtained[r][c] + "/" + s[i].maxMarks[r][c] + "\n");
+					}
+				}
+				pw.println("============================================================================"); 
 			}
 
 			pw.close();

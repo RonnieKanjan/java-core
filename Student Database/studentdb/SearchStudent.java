@@ -9,6 +9,7 @@ public class SearchStudent {
 				System.out.println("Branch = " + students[i].branch); 
 				System.out.println("Enrollment Number = " + students[i].enrollNo); 
 				System.out.println("Roll Number = " + students[i].rollNo);
+				System.out.println("Semester = " + students[i].sem);
 				return; 
 			}
 		
